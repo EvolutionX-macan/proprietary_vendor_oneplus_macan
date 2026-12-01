@@ -6,7 +6,7 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),macan)
 
-$(call add-radio-file-sha1-checked,radio/abl.img,bd0d5ec9b14c1582a40e15a78883d7d742c3dabf)
+$(call add-radio-file-sha1-checked,radio/abl.img,6bac3bd7e6c99ba6f3f1872c2fe07a44aa2a4603)
 $(call add-radio-file-sha1-checked,radio/aop.img,fef1f1a4fc7a1664f5ec3be7e1f8785cf8016f25)
 $(call add-radio-file-sha1-checked,radio/aop_config.img,69b7e4f778b7bb4c5d2cea65bffa76e45c699ccd)
 $(call add-radio-file-sha1-checked,radio/bluetooth.img,43b84f632f5c0f1cec3e543b4cb72fd5da1b5795)
