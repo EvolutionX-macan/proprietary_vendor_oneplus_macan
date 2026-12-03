@@ -81,7 +81,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/etc/PanelChaplin/Lut3D_311:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/Lut3D_311 \
     vendor/oneplus/macan/proprietary/odm/etc/PanelChaplin/Lut3D_312:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/Lut3D_312 \
     vendor/oneplus/macan/proprietary/odm/etc/PanelChaplin/panelchaplin:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/panelchaplin \
-    vendor/oneplus/macan/proprietary/odm/etc/aac_richtap.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap.config \
     vendor/oneplus/macan/proprietary/odm/etc/acdbdata/Audio_Parameter_Version.txt:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Audio_Parameter_Version.txt \
     vendor/oneplus/macan/proprietary/odm/etc/acdbdata/FTM/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/FTM/acdb_cal.acdb \
     vendor/oneplus/macan/proprietary/odm/etc/acdbdata/up_ve_enpuv6_ha.eai:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/up_ve_enpuv6_ha.eai \
@@ -878,6 +877,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/etc/init/init.camera_upate.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_upate.rc \
     vendor/oneplus/macan/proprietary/odm/etc/init/occe_create.rc:$(TARGET_COPY_OUT_ODM)/etc/init/occe_create.rc \
     vendor/oneplus/macan/proprietary/odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc \
+    vendor/oneplus/macan/proprietary/odm/etc/lra_model_0.conf:$(TARGET_COPY_OUT_ODM)/etc/lra_model_0.conf \
     vendor/oneplus/macan/proprietary/odm/etc/resourcemanager.xml:$(TARGET_COPY_OUT_ODM)/etc/resourcemanager.xml \
     vendor/oneplus/macan/proprietary/odm/etc/sensor/config/json_list:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/json_list \
     vendor/oneplus/macan/proprietary/odm/etc/sensor/config/lux_aod.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lux_aod.json \
@@ -926,11 +926,43 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl9.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl9.bin \
     vendor/oneplus/macan/proprietary/odm/etc/static_lut_bt2020_to_sRGB_mm.cube:$(TARGET_COPY_OUT_ODM)/etc/static_lut_bt2020_to_sRGB_mm.cube \
     vendor/oneplus/macan/proprietary/odm/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_ODM)/etc/usecaseKvManager.xml \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F0/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/WAVE_MMAP.txt \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_0.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_1.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_2.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_3.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_4.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F1/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/WAVE_MMAP.txt \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_0.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_1.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_2.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_3.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_4.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F2/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/WAVE_MMAP.txt \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_0.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_1.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_2.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_3.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_4.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F3/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/WAVE_MMAP.txt \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_0.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_1.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_2.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_3.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_4.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F4/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/WAVE_MMAP.txt \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_0.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_1.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_2.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_3.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_4.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/wave_lib/F_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F_MMAP.txt \
     vendor/oneplus/macan/proprietary/odm/etc/wifi/wcn7750/bdwlan.b0a:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/bdwlan.b0a \
     vendor/oneplus/macan/proprietary/odm/etc/wifi/wcn7750/bdwlan.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/bdwlan.b0e \
     vendor/oneplus/macan/proprietary/odm/etc/wifi/wcn7750/bdwlan.b0i:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/bdwlan.b0i \
     vendor/oneplus/macan/proprietary/odm/etc/wifi/wcn7750/bdwlan.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/bdwlan.elf \
     vendor/oneplus/macan/proprietary/odm/etc/wifi/wcn7750/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/regdb.bin \
+    vendor/oneplus/macan/proprietary/odm/firmware/aw8697_haptic_170.bin:$(TARGET_COPY_OUT_ODM)/firmware/aw8697_haptic_170.bin \
     vendor/oneplus/macan/proprietary/odm/firmware/fastchg/24877/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/24877/charging_hyper_mode_config.txt \
     vendor/oneplus/macan/proprietary/odm/firmware/fastchg/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/bms_heating_config.txt \
     vendor/oneplus/macan/proprietary/odm/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/charging_thermal_config_default.txt \
@@ -1462,6 +1494,7 @@ PRODUCT_PACKAGES += \
     libsfeShiftExtrapolation \
     libsgutils2 \
     libsiminputgenutil \
+    libsivibrator \
     libspectre \
     libswregistrationalgo \
     libtfestriping \
